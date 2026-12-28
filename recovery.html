@@ -6,6 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <title>Recovery — ONYX VAULT</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="language-tools.css">
 <script src="jsQR.min.js"></script>
 <script src="nostr.bundle.js"></script>
 <script src="hermes.js"></script>
@@ -35,7 +36,7 @@
 
   <div class="card">
     <div class="warn">
-      <strong>âš ï¸ Voraussetzung:</strong> Du musst zuvor <strong>kostenlos registriert</strong> sein (siehe <a href="register.html" style="color:var(--teal)">Registrierung</a>). Ohne Master-QR gibt es keinen Weg zurück.
+      <strong>⚠️ Voraussetzung:</strong> Du musst zuvor <strong>kostenlos registriert</strong> sein (siehe <a href="register.html" style="color:var(--teal)">Registrierung</a>). Ohne Master-QR gibt es keinen Weg zurück.
     </div>
   </div>
 
@@ -52,7 +53,7 @@
   </div>
 
   <div id="actionSection" class="card" style="display:none;border:1px solid var(--teal)">
-    <h2 style="color:var(--teal);border:none">âœ… Tresor identifiziert</h2>
+    <h2 style="color:var(--teal);border:none">✅ Tresor identifiziert</h2>
     <p>App-ID: <strong id="displayAppId"></strong></p>
     <p>Status: Bereit zum Senden. Klick auf den Button um Recovery an deine Nostr-Relays zu verteilen.</p>
     <button class="btn" style="width:100%;margin-top:12px;background:var(--teal);color:var(--bg);border:none;cursor:pointer;font-family:inherit;padding:14px"  id="auto_handler_1">🔐“ RECOVERY JETZT SENDEN (kostenlos)</button>
@@ -69,23 +70,23 @@
     <h2>Was bleibt — was wird ersetzt?</h2>
     <table>
       <tr><td>💥¬ Chat-Verläufe</td><td>Bleiben alle</td></tr>
-      <tr><td>ðŸ‘¥ Kontaktliste</td><td>Bleibt komplett</td></tr>
-      <tr><td>ðŸ§… Deine Onion-Adresse</td><td>Bleibt<br><small style="color:#2dd4ea;opacity:0.9;">Empfehlung: in App-Einstellungen manuell rotieren · wechselt ohnehin alle 24 h automatisch</small></td></tr>
-      <tr><td>📬± App-Settings</td><td>Bleiben</td></tr>
-      <tr><td>🔐‘ Alte Passphrase</td><td>Wird ersetzt</td></tr>
-      <tr><td>â±ï¸ PIN-Fehler-Counter</td><td>Zurückgesetzt</td></tr>
+      <tr><td>👥 Kontaktliste</td><td>Bleibt komplett</td></tr>
+      <tr><td>🧅 Deine Onion-Adresse</td><td>Bleibt<br><small style="color:#2dd4ea;opacity:0.9;">Empfehlung: in App-Einstellungen manuell rotieren · wechselt ohnehin alle 24 h automatisch</small></td></tr>
+      <tr><td>⚙️ App-Einstellungen</td><td>Bleiben</td></tr>
+      <tr><td>🔐 Alte Passphrase</td><td>Wird ersetzt</td></tr>
+      <tr><td>⏱️ PIN-Fehlerzähler</td><td>Zurückgesetzt</td></tr>
     </table>
   </div>
 
     <div class="card donation-card">
-    <h3 class="donation-title">â˜• Unterstützen — nur wenn du magst</h3>
+    <h3 class="donation-title">☕ Unterstützen — nur wenn du magst</h3>
     <p class="donation-text">
       ONYX VAULT ist ein Messenger für Menschen, denen Privatsphäre und Anonymität wichtig sind. Ich entwickle ihn als privater Programmierer aus Bielefeld, allein und aus eigener Tasche — ohne Investor, ohne Server, ohne Tracking, ohne Datenverkauf.<br><br>
 <strong>Aktuell drin:</strong> echtes P2P über Tor und die Fernlöschung des kompletten ONYX VAULT Accounts.<br><br>
 <strong>Was als nächstes kommt:</strong> ferngesteuertes Zurücksetzen des Android-Handys auf Werkseinstellung und ein Notfall-PIN für Situationen, in denen das Handy jemand anderem in die Hand fällt — Beamte, Grenzen, Verlust, Diebstahl.<br><br>
 Wenn du das Projekt sinnvoll findest und mich dabei unterstützen möchtest, geht jeder Euro direkt in die Weiterentwicklung. Vielen Dank.
     </p>
-    <a href="https://www.paypal.com/donate?business=jonassimonvolk@gmail.com&no_recurring=0&item_name=ONYX+VAULT+Entwicklung&currency_code=EUR" target="_blank" rel="noopener" class="donation-btn">💥™ PayPal Business · Trinkgeld · Hier spenden</a>
+    <a href="https://www.paypal.com/donate?business=jonassimonvolk@gmail.com&no_recurring=0&item_name=ONYX+VAULT+Entwicklung&currency_code=EUR" target="_blank" rel="noopener" class="donation-btn">💙 PayPal Business · Trinkgeld · Hier spenden</a>
     <p class="donation-meta">Jonas Volk · Bielefeld · Open Source</p>
   </div>
 
@@ -108,5 +109,6 @@ Wenn du das Projekt sinnvoll findest und mich dabei unterstützen möchtest, geh
 
 <script src="onyx-progress.js"></script>
 <script src="recovery.js"></script>
+<script defer src="language-tools.js" data-privnote-link="true"></script>
 </body>
 </html>

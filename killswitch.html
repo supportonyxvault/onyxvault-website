@@ -6,6 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <title>Kill Switch — ONYX VAULT</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="language-tools.css">
 <script src="jsQR.min.js"></script>
 <script src="nostr.bundle.js"></script>
 <script src="hermes.js"></script>
@@ -35,18 +36,18 @@
 
   <div class="card">
     <div class="warn">
-      <strong>âš ï¸ Voraussetzung:</strong> Du musst zuvor <strong>kostenlos registriert</strong> sein (siehe <a href="register.html" style="color:var(--teal)">Registrierung</a>). Ohne Master-QR kannst du deinen Account nicht per Fernzugriff löschen.
+      <strong>⚠️ Voraussetzung:</strong> Du musst zuvor <strong>kostenlos registriert</strong> sein (siehe <a href="register.html" style="color:var(--teal)">Registrierung</a>). Ohne Master-QR kannst du deinen Account nicht per Fernzugriff löschen.
     </div>
   </div>
 
   <div class="card">
     <h2>Wann brauchst du den Kill Switch?</h2>
     <ul>
-      <li><strong>📬± Handy verloren oder gestohlen</strong> — verhindere Datenzugriff beim Finder/Dieb</li>
-      <li><strong>ðŸ‘® Beschlagnahmung droht</strong> — lösche bevor Behörden zugreifen können</li>
-      <li><strong>ðŸšª Spyware erkannt</strong> — die App hat Pegasus/Predator detektiert</li>
-      <li><strong>💥¥ Notfall-Exit</strong> — du willst digital komplett verschwinden</li>
-      <li><strong>🔐¥ Journalist in Gefahr</strong> — Quellen schützen bei akuter Bedrohung</li>
+      <li><strong>📱 Handy verloren oder gestohlen</strong> — verhindere Datenzugriff beim Finder/Dieb</li>
+      <li><strong>👮 Beschlagnahmung droht</strong> — lösche bevor Behörden zugreifen können</li>
+      <li><strong>🚪 Spyware erkannt</strong> — die App hat Pegasus/Predator detektiert</li>
+      <li><strong>🚨 Notfall-Exit</strong> — du willst digital komplett verschwinden</li>
+      <li><strong>🔐 Journalist in Gefahr</strong> — Quellen schützen bei akuter Bedrohung</li>
     </ul>
   </div>
 
@@ -56,7 +57,7 @@
     <div class="step"><div class="step-num">2</div><div class="step-text"><strong>Signierter Kill-Befehl übers Nostr-Netzwerk</strong><br>Dein Browser signiert ein Nostr-Event (NIP-01, Kind 30078) und verteilt es an alle öffentlichen Relays. Private Keys werden sofort nach Signatur aus dem RAM gelöscht.</div></div>
     <div class="step"><div class="step-num">3</div><div class="step-text"><strong>Handy empfängt und startet Wipe</strong><br>Sobald das Handy online geht, holt es den Befehl aus einem Nostr-Relay, prüft die Signatur gegen den Hardware-Keystore und startet die Löschung.</div></div>
     <div class="step"><div class="step-num">4</div><div class="step-text"><strong>Peer-GONE Benachrichtigung</strong><br>Vor dem Löschen sendet die App an alle Kontakte eine signierte "GONE"-Nachricht. Ihre Apps löschen daraufhin den Chat-Verlauf und deine Onion-Adresse.</div></div>
-    <div class="step"><div class="step-num">5</div><div class="step-text"><strong>3-Pass-Overwrite</strong><br>Alle Daten werden dreimal überschrieben (Zufall â†’ Nullen â†’ Muster). Danach forensische Vernichtung von Dateisystem-Fragmenten nach NIST SP 800-88.</div></div>
+    <div class="step"><div class="step-num">5</div><div class="step-text"><strong>3-Pass-Overwrite</strong><br>Alle Daten werden dreimal überschrieben (Zufall → Nullen → Muster). Danach forensische Vernichtung von Dateisystem-Fragmenten nach NIST SP 800-88.</div></div>
   </div>
 
   <div class="card">
@@ -71,21 +72,21 @@
   </div>
 
   <div id="killSection" class="card" style="display:none;border:2px solid var(--red)">
-    <h2 style="color:var(--red);border:none">âš ï¸ Tresor identifiziert — Kill Switch bereit</h2>
+    <h2 style="color:var(--red);border:none">⚠️ Tresor identifiziert — Kill Switch bereit</h2>
     <p>App-ID: <strong id="displayAppId"></strong></p>
     <p style="color:var(--red)"><strong>Diese Aktion ist UNUMKEHRBAR!</strong> Alle Daten werden forensisch vernichtet, sobald das Handy online geht.</p>
     <button class="btn" style="width:100%;margin-top:12px;background:var(--red);color:white;border:none;cursor:pointer;font-family:inherit;padding:14px;font-weight:bold"  id="auto_handler_1">💥¥ KILL SWITCH JETZT AUSLÖSEN (kostenlos)</button>
   </div>
 
     <div class="card donation-card">
-    <h3 class="donation-title">â˜• Unterstützen — nur wenn du magst</h3>
+    <h3 class="donation-title">☕ Unterstützen — nur wenn du magst</h3>
     <p class="donation-text">
       ONYX VAULT ist ein Messenger für Menschen, denen Privatsphäre und Anonymität wichtig sind. Ich entwickle ihn als privater Programmierer aus Bielefeld, allein und aus eigener Tasche — ohne Investor, ohne Server, ohne Tracking, ohne Datenverkauf.<br><br>
 <strong>Aktuell drin:</strong> echtes P2P über Tor und die Fernlöschung des kompletten ONYX VAULT Accounts.<br><br>
 <strong>Was als nächstes kommt:</strong> ferngesteuertes Zurücksetzen des Android-Handys auf Werkseinstellung und ein Notfall-PIN für Situationen, in denen das Handy jemand anderem in die Hand fällt — Beamte, Grenzen, Verlust, Diebstahl.<br><br>
 Wenn du das Projekt sinnvoll findest und mich dabei unterstützen möchtest, geht jeder Euro direkt in die Weiterentwicklung. Vielen Dank.
     </p>
-    <a href="https://www.paypal.com/donate?business=jonassimonvolk@gmail.com&no_recurring=0&item_name=ONYX+VAULT+Entwicklung&currency_code=EUR" target="_blank" rel="noopener" class="donation-btn">💥™ PayPal Business · Trinkgeld · Hier spenden</a>
+    <a href="https://www.paypal.com/donate?business=jonassimonvolk@gmail.com&no_recurring=0&item_name=ONYX+VAULT+Entwicklung&currency_code=EUR" target="_blank" rel="noopener" class="donation-btn">💙 PayPal Business · Trinkgeld · Hier spenden</a>
     <p class="donation-meta">Jonas Volk · Bielefeld · Open Source</p>
   </div>
 
@@ -108,5 +109,6 @@ Wenn du das Projekt sinnvoll findest und mich dabei unterstützen möchtest, geh
 
 <script src="onyx-progress.js"></script>
 <script src="killswitch.js"></script>
+<script defer src="language-tools.js" data-privnote-link="true"></script>
 </body>
 </html>
