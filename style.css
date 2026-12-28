@@ -148,6 +148,16 @@ footer .copyright{margin-top:16px;opacity:0.6;font-size:11px;line-height:1.6}
 .privnote-promo-button:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(0,229,255,.38);color:#061014}
 .privnote-promo-meta{font-size:13px;color:#9eabb6;margin-top:12px}
 .privnote-promo-meta a{color:var(--teal)}
+.vault-intro{max-width:780px;font-size:17px;color:#dce7ed}
+.vault-flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:22px 0}
+.vault-flow-step{padding:18px;border:1px solid rgba(0,229,255,.28);border-radius:10px;background:linear-gradient(145deg,rgba(0,229,255,.07),rgba(8,12,16,.72))}
+.vault-flow-number{color:var(--teal);font:700 12px/1.4 monospace;letter-spacing:1.5px}
+.vault-flow-step h3{margin:8px 0;color:#e5faff;font-family:'Cinzel',serif}
+.vault-flow-step p{margin:0;color:#bdcbd3;font-size:14px}
+.vault-privacy-note{padding:14px 16px;border-left:3px solid var(--teal);background:rgba(0,229,255,.055);color:#c6d6de;font-size:14px}
+.privnote-how{display:grid;gap:8px;margin:18px 0}
+.privnote-how p{margin:0;padding:12px 14px;border-left:2px solid rgba(0,229,255,.48);background:rgba(0,229,255,.035);color:#d0dde4}
+.privnote-how strong{color:#eafaff}
 
 /* ========================================================
    Onyx Progress Overlay (Recovery/Killswitch) - added 2026-12-28

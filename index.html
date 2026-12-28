@@ -37,10 +37,27 @@
   </div>
 
   <div class="card">
-    <h2>So funktioniert ONYX VAULT (einfach erklärt)</h2>
-    <p>Stell dir vor, du und dein Freund habt jeder einen Tresor zuhause. Wenn ihr Nachrichten austauscht, läuft nichts über eine zentrale Postfiliale, sondern direkt von Tresor zu Tresor — durch verschlungene Geheimgänge (das Tor-Netzwerk), damit niemand sehen kann, wer mit wem spricht.</p>
-    <p>Die ganze App läuft in <strong>verschachtelten Containern</strong>: Jeder Container ist mit einem eigenen Schlüssel verschlossen. Deine Nachrichten liegen in einem Container, deine Kontakte in einem anderen, deine Identität in einem dritten. Wenn ihr euch über einen QR-Code als Freunde hinzufügt, generiert ihr gemeinsam einen weiteren Container — nur für euren Chat, nur mit eurem Schlüssel. Niemand sonst kann rein.</p>
-    <p>Alle Schlüssel sind so stark, dass sie nach heutigem Stand selbst mit zukünftigen Quantencomputern über Millionen Jahre nicht knackbar wären. Chats löschen sich automatisch spätestens nach 120 Sekunden forensisch — als hätten sie nie existiert.</p>
+    <h2>So funktioniert ONYX VAULT</h2>
+    <p class="vault-intro">ONYX VAULT ist ein Android-Messenger mit Fokus auf Privatsphäre: Kontakte werden per QR-Code verbunden, Nachrichten Ende-zu-Ende verschlüsselt und direkt zwischen den Geräten über Tor zugestellt. Ein Konto mit Telefonnummer oder Klarnamen ist laut Projektangaben nicht erforderlich.</p>
+    <div class="vault-flow" aria-label="Ablauf einer Nachricht">
+      <article class="vault-flow-step">
+        <span class="vault-flow-number">01</span>
+        <h3>Privat verbinden</h3>
+        <p>Du und dein Kontakt tauschen QR-Codes aus. So wird die Verbindung eingerichtet, ohne ein öffentliches Profil mit Telefonnummer anzulegen.</p>
+      </article>
+      <article class="vault-flow-step">
+        <span class="vault-flow-number">02</span>
+        <h3>Verschlüsselt senden</h3>
+        <p>Nachrichten werden auf dem Gerät verschlüsselt und über das Tor-Netzwerk übertragen. Für Offline-Zustellung kann ein verschlüsseltes Event über öffentliche Nostr-Relays vermittelt werden.</p>
+      </article>
+      <article class="vault-flow-step">
+        <span class="vault-flow-number">03</span>
+        <h3>Auf dem Gerät löschen</h3>
+        <p>Chats werden laut App-Einstellungen nach 60, 90 oder 120 Sekunden aus dem Arbeitsspeicher entfernt. Es gibt keine zentrale Vault-Chatdatenbank.</p>
+      </article>
+    </div>
+    <p class="vault-privacy-note"><strong>Privatsphäre ohne leere Versprechen:</strong> ONYX VAULT verzichtet auf Telefonnummern und zentrale Chatprofile. Bei Offline-Zustellung verarbeiten Relay-Betreiber verschlüsselte Events; wie bei jedem Dienst können Gerät, Betriebssystem und Netzwerkumgebung Einfluss auf die Privatsphäre haben. Absolute Anonymität lässt sich nicht pauschal garantieren.</p>
+    <p>Das App-Symbol auf dem Smartphone lässt sich – abhängig von der installierten App-Version – mit alternativen Motiven anpassen.</p>
   </div>
 
   <div class="card">
@@ -157,19 +174,25 @@ Wenn du das Projekt sinnvoll findest und mich dabei unterstützen möchtest, geh
     <p class="donation-meta">Jonas Volk · Bielefeld · Open Source</p>
   </div>
   <section class="card privnote-promo-card" aria-labelledby="privnote-promo-title">
-    <div class="privnote-promo-kicker">✉️ ONYX SICHERHEITS-ÖKOSYSTEM</div>
-    <h2 id="privnote-promo-title">ONYX PRIVNOTE — Nachrichten, die verschwinden</h2>
-    <p class="privnote-promo-lead">Sende vertrauliche Informationen einmalig und verschlüsselt — direkt im Browser, ohne Konto und mit optionalem Passwort.</p>
+    <div class="privnote-promo-kicker">✉️ ZWEI WEGE. EIN FOKUS: PRIVATSPHÄRE.</div>
+    <h2 id="privnote-promo-title">ONYX PRIVNOTE — vertrauliche Einmalnachrichten im Browser</h2>
+    <p class="privnote-promo-lead">Sende eine Nachricht oder unterstützte Datei an jemanden, der ONYX VAULT gar nicht installiert hat. Kein Privnote-Konto, keine Registrierung und kein Name erforderlich.</p>
     <div class="privnote-promo-highlights">
-      <span>Zero-Knowledge-Verschlüsselung</span>
-      <span>Einmal-Link mit optionalem Passwort</span>
-      <span>Nach dem Lesen gelöscht</span>
+      <span>Verschlüsselung im Browser</span>
+      <span>Einmal-Link, optional mit Passwort</span>
+      <span>Text, JPG, PNG, PDF oder TXT</span>
+      <span>Clearnet-Link und – sofern verfügbar – Onion-Link</span>
     </div>
-    <p>Jede Note erhält eine eigene .onion-Adresse. Ideal für einmalige Passwort-Übergaben, Recovery-Phrasen und vertrauliche Hinweise.</p>
-    <a class="privnote-promo-button" href="https://supportonyxvault.github.io/onyx-privnote/" target="_blank" rel="noopener noreferrer">
-      ✉️ ONYX PRIVNOTE jetzt öffnen <span aria-hidden="true">→</span>
+    <div class="privnote-how">
+      <p><strong>1. Erstellen:</strong> Schreibe deine Nachricht im Browser, hänge bei Bedarf eine Datei an und wähle Ablaufzeit sowie optionales Passwort.</p>
+      <p><strong>2. Teilen:</strong> Privnote verschlüsselt den Inhalt im Browser. Der Schlüssel steckt im Link. Du kannst diesen Link über E-Mail oder einen Messenger deiner Wahl teilen – behandle ihn wie ein Geheimnis: Jeder, der ihn erhält, kann die Note öffnen, sofern du kein zusätzliches Passwort festgelegt hast.</p>
+      <p><strong>3. Lesen & löschen:</strong> Der Empfänger öffnet den Link in einem normalen Browser; die Note wird nach dem Lesen oder Ablauf gelöscht. Eine Antwort ist als neue, separate Privnote möglich, nicht als Chat im selben Thread.</p>
+    </div>
+    <p class="privnote-promo-meta">Für Nachrichten, die über Tor zugänglich sein sollen, kann zusätzlich eine .onion-Adresse bereitgestellt werden. Open Source · <a href="https://github.com/supportonyxvault/onyx-privnote" target="_blank" rel="noopener noreferrer">Quellcode auf GitHub</a></p>
+    <a class="privnote-promo-button" href="https://supportonyxvault.github.io/onyx-privnote/index.html">
+      ✉️ ONYX PRIVNOTE öffnen <span aria-hidden="true">→</span>
     </a>
-    <p class="privnote-promo-meta">Open Source · Ohne Konto · <a href="https://github.com/supportonyxvault/onyx-privnote" target="_blank" rel="noopener noreferrer">Quellcode auf GitHub</a></p>
+    <p class="privnote-promo-meta">Privnote und Vault sind unterschiedliche Werkzeuge: Einmalnachricht im Browser oder Messenger-App für laufende Chats.</p>
   </section>
 
 
@@ -182,6 +205,7 @@ Wenn du das Projekt sinnvoll findest und mich dabei unterstützen möchtest, geh
       <a href="killswitch.html" class="foot-link">Kill Switch</a> ·
       <a href="impressum.html" class="foot-link">Impressum</a> ·
       <a href="datenschutz.html" class="foot-link">Datenschutz</a>
+      · <a href="https://supportonyxvault.github.io/onyx-privnote/index.html" class="foot-link">ONYX PRIVNOTE</a>
     </div>
     <div class="copyright">
       © 2026 ONYX VAULT V1 · Open Source<br>
