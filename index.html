@@ -6,6 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <title>ONYX VAULT — Dezentraler Tor-Messenger</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="language-tools.css">
 </head>
 <body>
 <div class="container">
@@ -46,42 +47,42 @@
     <h2>Was macht ONYX VAULT besonders?</h2>
     <div class="features">
       <div class="feature">
-        <span class="feature-icon">ðŸ§…</span>
+        <span class="feature-icon">🧅</span>
         <h3>Tor-Netzwerk Routing</h3>
         <p>Deine Nachrichten laufen über das Tor-Netzwerk mit weltweit über 7.000 Freiwilligen-Knoten. Niemand kann rückverfolgen, wer mit wem spricht — obfs4-Bridges verschleiern sogar, dass du überhaupt Tor benutzt.</p>
       </div>
       <div class="feature">
-        <span class="feature-icon">🔐</span>
+        <span class="feature-icon">🔐</span>
         <h3>Quanten-sichere Verschlüsselung</h3>
         <p>Kyber-1024 + X25519 Hybrid-Handshake nach Signal-Standard. Double Ratchet mit ChaCha20-Poly1305 pro Nachricht. Sicher auch gegen zukünftige Quantencomputer.</p>
       </div>
       <div class="feature">
-        <span class="feature-icon">📬±</span>
+        <span class="feature-icon">🛡️</span>
         <h3>Hardware-Schlüsselspeicher</h3>
         <p>Deine Master-Schlüssel werden im Sicherheits-Chip deines Handys gespeichert — Samsung Knox Vault, Google Titan M2 oder StrongBox. Selbst Behörden können sie nicht auslesen.</p>
       </div>
       <div class="feature">
-        <span class="feature-icon">💥¥</span>
+        <span class="feature-icon">💥</span>
         <h3>RAM-Only Chat</h3>
         <p>Nachrichten existieren nur im flüchtigen Arbeitsspeicher — nie auf der Festplatte. Nach 60/90/120 Sekunden erfolgt forensische 3-fach-Überschreibung mit Zufall, Nullen und Mustern.</p>
       </div>
       <div class="feature">
-        <span class="feature-icon">📬¬</span>
+        <span class="feature-icon">📨</span>
         <h3>Nostr Offline-Mailbox</h3>
         <p>Ist dein Partner offline? Deine Nachricht wird verschlüsselt auf dezentralen Nostr-Relays zwischengelagert. 72 Stunden Auto-Purge, komplett verschlüsselt — keine Metadaten einsehbar.</p>
       </div>
       <div class="feature">
-        <span class="feature-icon">ðŸ›¡ï¸</span>
+        <span class="feature-icon">🛡️</span>
         <h3>Spyware-Scanner</h3>
         <p>Integrierter Scanner nach Amnesty International MVT-Standard. Erkennt Pegasus, Predator, Reign und Root/Frida/Xposed-Angriffe automatisch im Hintergrund.</p>
       </div>
       <div class="feature">
-        <span class="feature-icon">📬¸</span>
+        <span class="feature-icon">🖼️</span>
         <h3>Bunker-Fotos</h3>
         <p>Fotos werden in 32KB-Fragmente zerlegt, doppelt verschlüsselt und als ZIP transportiert. EXIF-Daten (Standort, Kamera) werden entfernt. Fotos existieren nur im RAM — nie auf der Festplatte.</p>
       </div>
       <div class="feature">
-        <span class="feature-icon">🔐‘</span>
+        <span class="feature-icon">🔐</span>
         <h3>PIN + Hardware-Keystore</h3>
         <p>Deine PIN wird mit Argon2id gegen den Hardware-Keystore gehärtet. Angreifer müssten den physischen Sicherheits-Chip knacken — mathematisch nicht möglich.</p>
       </div>
@@ -109,21 +110,21 @@
   <div class="card">
     <h2>Zero-Server Architektur</h2>
     <p>ONYX VAULT betreibt <strong>keinen einzigen Server</strong>. Weder für Chats noch für Recovery oder Kill Switch. Alle Kommunikation läuft über zwei dezentrale Netzwerke:</p>
-    <div class="step"><div class="step-num">ðŸ§…</div><div class="step-text"><strong>Tor-Netzwerk</strong> — für direkte Peer-to-Peer-Chats über Onion-Services. 7.000+ öffentliche Knoten weltweit.</div></div>
-    <div class="step"><div class="step-num">📬¬</div><div class="step-text"><strong>Nostr-Relays</strong> — für Offline-Mailbox, Recovery- und Kill-Commands. Öffentliche, dezentrale WebSocket-Relays. Du kannst eigene nutzen.</div></div>
+    <div class="step"><div class="step-num">🧅</div><div class="step-text"><strong>Tor-Netzwerk</strong> — für direkte Peer-to-Peer-Chats über Onion-Services. 7.000+ öffentliche Knoten weltweit.</div></div>
+    <div class="step"><div class="step-num">📨</div><div class="step-text"><strong>Nostr-Relays</strong> — für Offline-Mailbox, Recovery- und Kill-Commands. Öffentliche, dezentrale WebSocket-Relays. Du kannst eigene nutzen.</div></div>
     <div class="info"><strong>Was heißt das für dich?</strong> Keine Firma kann abgeschaltet werden. Keine Datenbank beschlagnahmt. Kein zentraler Betreiber hat jemals Einblick in deine Daten.</div>
   </div>
 
   <div class="card">
     <h2>Für wen ist ONYX VAULT?</h2>
     <table>
-      <tr><td>🎙™ï¸ Journalisten</td><td>Quellenschutz</td></tr>
-      <tr><td>âš–ï¸ Anwälte & Notare</td><td>Mandantengeheimnis</td></tr>
-      <tr><td>💥¼ Unternehmer</td><td>Geschäftsgeheimnisse</td></tr>
-      <tr><td>ðŸ‘¨—ðŸ‘©—ðŸ‘§ Familien</td><td>Privatsphäre</td></tr>
-      <tr><td>ðŸ³ï¸—ðŸŒˆ Aktivisten</td><td>Schutz vor Überwachung</td></tr>
-      <tr><td>ðŸ©º Mediziner</td><td>DSGVO-Patientendaten</td></tr>
-      <tr><td>🔐¬ Forscher</td><td>Vertrauliche Kollaboration</td></tr>
+      <tr><td>🎙️ Journalisten</td><td>Quellenschutz</td></tr>
+      <tr><td>⚖️ Anwälte & Notare</td><td>Mandantengeheimnis</td></tr>
+      <tr><td>💼 Unternehmer</td><td>Geschäftsgeheimnisse</td></tr>
+      <tr><td>👨‍👩‍👧 Familien</td><td>Privatsphäre</td></tr>
+      <tr><td>🏳️‍🌈 Aktivisten</td><td>Schutz vor Überwachung</td></tr>
+      <tr><td>🩺 Mediziner</td><td>DSGVO-Patientendaten</td></tr>
+      <tr><td>🔬 Forscher</td><td>Vertrauliche Kollaboration</td></tr>
     </table>
     <div class="info"><strong>Klarstellung:</strong> ONYX VAULT ist kein Werkzeug für illegale Aktivitäten. Nutzer von ONYX VAULT wollen Privatsphäre — nichts weiter.</div>
   </div>
@@ -145,29 +146,31 @@
   </div>
 
     <div class="card donation-card">
-    <h3 class="donation-title">â˜• Unterstützen — nur wenn du magst</h3>
+    <h3 class="donation-title">☕ Unterstützen — nur wenn du magst</h3>
     <p class="donation-text">
       ONYX VAULT ist ein Messenger für Menschen, denen Privatsphäre und Anonymität wichtig sind. Ich entwickle ihn als privater Programmierer aus Bielefeld, allein und aus eigener Tasche — ohne Investor, ohne Server, ohne Tracking, ohne Datenverkauf.<br><br>
 <strong>Aktuell drin:</strong> echtes P2P über Tor und die Fernlöschung des kompletten ONYX VAULT Accounts.<br><br>
 <strong>Was als nächstes kommt:</strong> ferngesteuertes Zurücksetzen des Android-Handys auf Werkseinstellung und ein Notfall-PIN für Situationen, in denen das Handy jemand anderem in die Hand fällt — Beamte, Grenzen, Verlust, Diebstahl.<br><br>
 Wenn du das Projekt sinnvoll findest und mich dabei unterstützen möchtest, geht jeder Euro direkt in die Weiterentwicklung. Vielen Dank.
     </p>
-    <a href="https://www.paypal.com/donate?business=jonassimonvolk@gmail.com&no_recurring=0&item_name=ONYX+VAULT+Entwicklung&currency_code=EUR" target="_blank" rel="noopener" class="donation-btn">💥™ PayPal Business · Trinkgeld · Hier spenden</a>
+    <a href="https://www.paypal.com/donate?business=jonassimonvolk@gmail.com&no_recurring=0&item_name=ONYX+VAULT+Entwicklung&currency_code=EUR" target="_blank" rel="noopener" class="donation-btn">💙 PayPal Business · Trinkgeld · Hier spenden</a>
     <p class="donation-meta">Jonas Volk · Bielefeld · Open Source</p>
-  </div>  <div class="card privnote-promo-card" style="border:2px solid #2dd4ea;background:linear-gradient(135deg,rgba(45,212,234,0.08),rgba(0,0,0,0.3));">
-    <h3 style="color:#2dd4ea;margin-top:0;">✉️ Schwester-Produkt: ONYX PRIVNOTE</h3>
-    <p style="color:#c7c9d1;line-height:1.6;">
-      Selbstzerstörende verschlüsselte Nachrichten im Browser — Zero-Knowledge, ohne Account, mit optionalem Passwort.<br>
-      Jede Note bekommt ihre <strong>eigene .onion-Adresse</strong>. Nach dem Lesen (oder nach Ablauf) wird sie 3-fach überschrieben und ist weg.<br><br>
-      <strong>Perfekt für:</strong> einmalige Passwort-Übergabe, Wallet-Recovery-Phrases, Journalisten-Tipps, alles was den Empfänger erreicht und dann verschwindet.
-    </p>
-    <a href="http://kmqwvjhdnxjue2mnd5uch44x2qfdlni5ld5vss6p5cwud2zse62lkfid.onion" target="_blank" rel="noopener" style="display:inline-block;padding:12px 24px;background:#2dd4ea;color:#050507;border-radius:8px;text-decoration:none;font-weight:600;margin-top:8px;">
-      ✉️ ONYX PRIVNOTE öffnen →
-    </a>
-    <p style="color:#9a9aae;font-size:0.85rem;margin-top:12px;">
-      Open Source · Same Mini-Server als ONYX VAULT · <a href="https://github.com/supportonyxvault/onyx-privnote" target="_blank" rel="noopener" style="color:#5eeafb;">GitHub</a>
-    </p>
   </div>
+  <section class="card privnote-promo-card" aria-labelledby="privnote-promo-title">
+    <div class="privnote-promo-kicker">✉️ ONYX SICHERHEITS-ÖKOSYSTEM</div>
+    <h2 id="privnote-promo-title">ONYX PRIVNOTE — Nachrichten, die verschwinden</h2>
+    <p class="privnote-promo-lead">Sende vertrauliche Informationen einmalig und verschlüsselt — direkt im Browser, ohne Konto und mit optionalem Passwort.</p>
+    <div class="privnote-promo-highlights">
+      <span>Zero-Knowledge-Verschlüsselung</span>
+      <span>Einmal-Link mit optionalem Passwort</span>
+      <span>Nach dem Lesen gelöscht</span>
+    </div>
+    <p>Jede Note erhält eine eigene .onion-Adresse. Ideal für einmalige Passwort-Übergaben, Recovery-Phrasen und vertrauliche Hinweise.</p>
+    <a class="privnote-promo-button" href="https://supportonyxvault.github.io/onyx-privnote/" target="_blank" rel="noopener noreferrer">
+      ✉️ ONYX PRIVNOTE jetzt öffnen <span aria-hidden="true">→</span>
+    </a>
+    <p class="privnote-promo-meta">Open Source · Ohne Konto · <a href="https://github.com/supportonyxvault/onyx-privnote" target="_blank" rel="noopener noreferrer">Quellcode auf GitHub</a></p>
+  </section>
 
 
   <footer>
@@ -186,5 +189,6 @@ Wenn du das Projekt sinnvoll findest und mich dabei unterstützen möchtest, geh
     </div>
   </footer>
 </div>
+<script defer src="language-tools.js" data-privnote-link="true"></script>
 </body>
 </html>
