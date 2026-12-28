@@ -35,16 +35,16 @@
 
   <div class="card">
     <div class="warn">
-      <strong>âš ï¸ Voraussetzung:</strong> Du musst zuvor <strong>kostenlos registriert</strong> sein (siehe <a href="register.html" style="color:var(--teal)">Registrierung</a>). Ohne Master-QR gibt es keinen Weg zurÃ¼ck.
+      <strong>âš ï¸ Voraussetzung:</strong> Du musst zuvor <strong>kostenlos registriert</strong> sein (siehe <a href="register.html" style="color:var(--teal)">Registrierung</a>). Ohne Master-QR gibt es keinen Weg zurück.
     </div>
   </div>
 
   <div class="card">
     <h2>Master-QR hochladen</h2>
-    <p>Lade deinen Master-QR hoch (den du bei der Registrierung erzeugt hast). Ein signierter Recovery-Befehl wird Ã¼ber die Nostr-Relays an deine App verteilt.</p>
+    <p>Lade deinen Master-QR hoch (den du bei der Registrierung erzeugt hast). Ein signierter Recovery-Befehl wird über die Nostr-Relays an deine App verteilt.</p>
     <div class="upload-zone" id="dropZone" fileInput').click()">
       <div class="upload-icon">ðŸ”²</div>
-      <div><strong>Master-QR fÃ¼r Recovery</strong></div>
+      <div><strong>Master-QR für Recovery</strong></div>
       <div style="opacity:0.7;font-size:13px;margin-top:8px">Hier klicken oder PNG/JPG reinziehen</div>
       <input type="file" id="fileInput" accept="image/png,image/jpeg">
     </div>
@@ -60,30 +60,30 @@
 
   <div class="card">
     <h2>So funktioniert Recovery</h2>
-    <div class="step"><div class="step-num">1</div><div class="step-text"><strong>Master-QR hochladen</strong><br>Deine IdentitÃ¤t wird lokal im Browser entschlÃ¼sselt (AES-GCM mit App-ID als Key). Private Keys bleiben nur im RAM.</div></div>
+    <div class="step"><div class="step-num">1</div><div class="step-text"><strong>Master-QR hochladen</strong><br>Deine Identität wird lokal im Browser entschlüsselt (AES-GCM mit App-ID als Key). Private Keys bleiben nur im RAM.</div></div>
     <div class="step"><div class="step-num">2</div><div class="step-text"><strong>Signierter Nostr-Befehl</strong><br>Ein kryptografisch signiertes Event (NIP-01, Kind 30081) wird an alle Nostr-Relays verteilt. Weder Dritte noch die Relays sehen deinen App-Inhalt.</div></div>
-    <div class="step"><div class="step-num">3</div><div class="step-text"><strong>Handy empfÃ¤ngt und entsperrt</strong><br>Sobald dein Handy online geht, holt die App den Befehl von einem Nostr-Relay, prÃ¼ft die Signatur gegen deinen Hardware-Keystore und entsperrt sich. Alte Daten bleiben erhalten.</div></div>
+    <div class="step"><div class="step-num">3</div><div class="step-text"><strong>Handy empfängt und entsperrt</strong><br>Sobald dein Handy online geht, holt die App den Befehl von einem Nostr-Relay, prüft die Signatur gegen deinen Hardware-Keystore und entsperrt sich. Alte Daten bleiben erhalten.</div></div>
   </div>
 
   <div class="card">
     <h2>Was bleibt â€” was wird ersetzt?</h2>
     <table>
-      <tr><td>ðŸ’¬ Chat-VerlÃ¤ufe</td><td>Bleiben alle</td></tr>
+      <tr><td>ðŸ’¬ Chat-Verläufe</td><td>Bleiben alle</td></tr>
       <tr><td>ðŸ‘¥ Kontaktliste</td><td>Bleibt komplett</td></tr>
       <tr><td>ðŸ§… Deine Onion-Adresse</td><td>Bleibt<br><small style="color:#2dd4ea;opacity:0.9;">Empfehlung: in App-Einstellungen manuell rotieren Â· wechselt ohnehin alle 24 h automatisch</small></td></tr>
       <tr><td>ðŸ“± App-Settings</td><td>Bleiben</td></tr>
       <tr><td>ðŸ”‘ Alte Passphrase</td><td>Wird ersetzt</td></tr>
-      <tr><td>â±ï¸ PIN-Fehler-Counter</td><td>ZurÃ¼ckgesetzt</td></tr>
+      <tr><td>â±ï¸ PIN-Fehler-Counter</td><td>Zurückgesetzt</td></tr>
     </table>
   </div>
 
     <div class="card donation-card">
-    <h3 class="donation-title">â˜• UnterstÃ¼tzen â€” nur wenn du magst</h3>
+    <h3 class="donation-title">â˜• Unterstützen â€” nur wenn du magst</h3>
     <p class="donation-text">
-      ONYX VAULT ist ein Messenger fÃ¼r Menschen, denen PrivatsphÃ¤re und AnonymitÃ¤t wichtig sind. Ich entwickle ihn als privater Programmierer aus Bielefeld, allein und aus eigener Tasche â€” ohne Investor, ohne Server, ohne Tracking, ohne Datenverkauf.<br><br>
-<strong>Aktuell drin:</strong> echtes P2P Ã¼ber Tor und die FernlÃ¶schung des kompletten ONYX VAULT Accounts.<br><br>
-<strong>Was als nÃ¤chstes kommt:</strong> ferngesteuertes ZurÃ¼cksetzen des Android-Handys auf Werkseinstellung und ein Notfall-PIN fÃ¼r Situationen, in denen das Handy jemand anderem in die Hand fÃ¤llt â€” Beamte, Grenzen, Verlust, Diebstahl.<br><br>
-Wenn du das Projekt sinnvoll findest und mich dabei unterstÃ¼tzen mÃ¶chtest, geht jeder Euro direkt in die Weiterentwicklung. Vielen Dank.
+      ONYX VAULT ist ein Messenger für Menschen, denen Privatsphäre und Anonymität wichtig sind. Ich entwickle ihn als privater Programmierer aus Bielefeld, allein und aus eigener Tasche â€” ohne Investor, ohne Server, ohne Tracking, ohne Datenverkauf.<br><br>
+<strong>Aktuell drin:</strong> echtes P2P über Tor und die Fernlöschung des kompletten ONYX VAULT Accounts.<br><br>
+<strong>Was als nächstes kommt:</strong> ferngesteuertes Zurücksetzen des Android-Handys auf Werkseinstellung und ein Notfall-PIN für Situationen, in denen das Handy jemand anderem in die Hand fällt â€” Beamte, Grenzen, Verlust, Diebstahl.<br><br>
+Wenn du das Projekt sinnvoll findest und mich dabei unterstützen möchtest, geht jeder Euro direkt in die Weiterentwicklung. Vielen Dank.
     </p>
     <a href="https://www.paypal.com/donate?business=jonassimonvolk@gmail.com&no_recurring=0&item_name=ONYX+VAULT+Entwicklung&currency_code=EUR" target="_blank" rel="noopener" class="donation-btn">ðŸ’™ PayPal Business Â· Trinkgeld Â· Hier spenden</a>
     <p class="donation-meta">Jonas Volk Â· Bielefeld Â· Open Source</p>
@@ -101,7 +101,7 @@ Wenn du das Projekt sinnvoll findest und mich dabei unterstÃ¼tzen mÃ¶chtest,
     </div>
     <div class="copyright">
       Â© 2026 ONYX VAULT V1 Â· Open Source<br>
-      Dezentral Â· VerschlÃ¼sselt Â· Privat
+      Dezentral Â· Verschlüsselt Â· Privat
     </div>
   </footer>
 </div>

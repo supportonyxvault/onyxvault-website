@@ -1,7 +1,7 @@
 /**
- * ONYX VAULT - HERMES AGENT v4.3 (App-kompatible Verschluesselung)
+ * ONYX VAULT - HERMES AGENT v4.3 (App-kompatible Verschlüsselung)
  *
- * KRITISCH: Diese Datei muss BIT-GENAU das selbe Verschluesselungsformat wie
+ * KRITISCH: Diese Datei muss BIT-GENAU das selbe Verschlüsselungsformat wie
  *           EncryptionManager.encryptWithPassphrase in der App verwenden!
  *
  * APP-FORMAT (EncryptionManager.kt):
@@ -55,7 +55,7 @@
     return crypto.subtle.importKey('raw', hash, { name: 'AES-GCM' }, false, ['encrypt', 'decrypt']);
   }
 
-  // --- APP-KOMPATIBLE Entschluesselung ---
+  // --- APP-KOMPATIBLE Entschlüsselung ---
   // Format: base64(iv[12] || ciphertext_mit_tag)
   async function decryptAppFormat(b64Payload, passphrase) {
     if (!passphrase) return null;
@@ -73,7 +73,7 @@
     }
   }
 
-  // --- APP-KOMPATIBLE Verschluesselung ---
+  // --- APP-KOMPATIBLE Verschlüsselung ---
   async function encryptAppFormat(plaintext, passphrase) {
     const iv = crypto.getRandomValues(new Uint8Array(NONCE_LEN));
     const key = await sha256Key(passphrase);
@@ -102,7 +102,7 @@
      */
     transformRegToMaster: async function(regQrString, userPassphrase) {
       try {
-        if (typeof regQrString !== 'string') return { ok: false, error: 'kein gueltiger QR' };
+        if (typeof regQrString !== 'string') return { ok: false, error: 'kein gültiger QR' };
         const t = regQrString.trim();
         if (t.startsWith('ONYX_MASTER')) {
           return { ok: false, error: 'Das ist bereits ein Master-QR, kein Registrierungs-QR.' };
@@ -131,27 +131,27 @@
 
         const plaintext = await decryptAppFormat(payload, decryptPass);
         if (!plaintext) {
-          return { ok: false, error: 'Entschluesselung fehlgeschlagen. ' + (protocol === 'ONYX3P' ? 'Falsches Cloud-Passwort?' : 'QR beschaedigt?') };
+          return { ok: false, error: 'Entschlüsselung fehlgeschlagen. ' + (protocol === 'ONYX3P' ? 'Falsches Cloud-Passwort?' : 'QR beschaedigt?') };
         }
 
         let identity;
         try { identity = JSON.parse(plaintext); } catch (e) {
-          return { ok: false, error: 'QR-Inhalt ist kein gueltiges JSON (QR beschaedigt).' };
+          return { ok: false, error: 'QR-Inhalt ist kein gültiges JSON (QR beschaedigt).' };
         }
 
         // ENVELOPE-AUSPACKEN: Die App packt die Payload in einen signierten Umschlag
         //   {p: "<payload-als-string>", s: "<signature>"}
-        // -> Payload-string parsen, Signature kann die Website nicht pruefen (ECDSA-Pub-Key fehlt)
+        // -> Payload-string parsen, Signature kann die Website nicht prüfen (ECDSA-Pub-Key fehlt)
         if (identity && identity.p && identity.s) {
           try { identity = JSON.parse(identity.p); }
           catch (e) { return { ok: false, error: 'Envelope-Payload nicht lesbar.' }; }
         }
 
         if (!identity.app_id || !identity.ks_priv || !identity.pub) {
-          return { ok: false, error: 'QR enthaelt keine gueltige Identitaet (fehlende Felder: ' + Object.keys(identity).join(',') + ').' };
+          return { ok: false, error: 'QR enthaelt keine gültige Identität (fehlende Felder: ' + Object.keys(identity).join(',') + ').' };
         }
 
-        // Master-Umhuellung mit zusaetzlichen Markern
+        // Master-Umhuellung mit zusätzlichen Markern
         const entropy = bytesToHex(crypto.getRandomValues(new Uint8Array(32)));
         const masterPayload = Object.assign({}, identity, {
           type: 'MASTER',
@@ -160,7 +160,7 @@
           entropy: entropy
         });
 
-        // Master-QR mit gleichem App-Format verschluesseln (SHA-256 Key, iv+ct)
+        // Master-QR mit gleichem App-Format verschlüsseln (SHA-256 Key, iv+ct)
         const masterPass = userPassphrase || appId;
         const masterEnc = await encryptAppFormat(JSON.stringify(masterPayload), masterPass);
         const prefix = userPassphrase ? 'ONYX_MASTER_P' : 'ONYX_MASTER';
@@ -177,11 +177,11 @@
     },
 
     /**
-     * Lade Master-Identitaet. Lehnt Reg-QR mit klarer Fehlermeldung ab.
+     * Lade Master-Identität. Lehnt Reg-QR mit klarer Fehlermeldung ab.
      */
     saveIdentity: async function(qrString, userPassphrase) {
       try {
-        if (typeof qrString !== 'string') return { ok: false, error: 'kein gueltiger QR' };
+        if (typeof qrString !== 'string') return { ok: false, error: 'kein gültiger QR' };
         const t = qrString.trim();
 
         if (t.startsWith('ONYX3:') || t.startsWith('ONYX3P:')) {
@@ -216,7 +216,7 @@
 
         const plaintext = await decryptAppFormat(payload, decryptPass);
         if (!plaintext) {
-          return { ok: false, error: 'Entschluesselung fehlgeschlagen. Falsches Passwort oder beschaedigter Master-QR?' };
+          return { ok: false, error: 'Entschlüsselung fehlgeschlagen. Falsches Passwort oder beschaedigter Master-QR?' };
         }
 
         let identity;
@@ -231,7 +231,7 @@
         }
 
         if (identity.type !== 'MASTER') {
-          return { ok: false, error: 'QR ist kein gueltiger Master.' };
+          return { ok: false, error: 'QR ist kein gültiger Master.' };
         }
         if (!identity.app_id || !identity.ks_priv || !identity.pub) {
           return { ok: false, error: 'Master-QR beschaedigt (fehlende Felder).' };

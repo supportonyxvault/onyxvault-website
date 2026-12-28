@@ -47,7 +47,7 @@ document.getElementById('generateBtn').addEventListener('click', async () => {
   const btn = document.getElementById('generateBtn');
   btn.disabled = true; btn.textContent = '⏳ Generiere...';
   const gen = document.getElementById('genStatus');
-  gen.textContent = 'Erzeuge Token + Verschluesselung...';
+  gen.textContent = 'Erzeuge Token + Verschlüsselung...';
   document.getElementById('resultCard').style.display = 'block';
 
   try {
@@ -97,7 +97,7 @@ document.getElementById('generateBtn').addEventListener('click', async () => {
     pdf.addImage(qr1Cv.toDataURL('image/png'), 'PNG', 15, 25, 60, 60);
     pdf.setFontSize(7); pdf.setTextColor(200, 200, 200);
     pdf.text('1. SCAN mit Phone-Kamera', 45, 93, { align: 'center' });
-    pdf.text('Oeffnet die Trigger-Seite', 45, 98, { align: 'center' });
+    pdf.text('Öffnet die Trigger-Seite', 45, 98, { align: 'center' });
     pdf.setFontSize(6); pdf.setTextColor(239, 68, 68);
     pdf.text('NUR IM NOTFALL VERWENDEN', 45, 110, { align: 'center' });
     pdf.text('Nach Scan: Karte umdrehen', 45, 114, { align: 'center' });
@@ -108,7 +108,7 @@ document.getElementById('generateBtn').addEventListener('click', async () => {
     pdf.addImage(qr2Cv.toDataURL('image/png'), 'PNG', 105, 25, 60, 60);
     pdf.setFontSize(7); pdf.setTextColor(200, 200, 200);
     pdf.text('2. SCAN mit Trigger-Seite', 135, 93, { align: 'center' });
-    pdf.text('Loest Killswitch automatisch aus', 135, 98, { align: 'center' });
+    pdf.text('Löst Killswitch automatisch aus', 135, 98, { align: 'center' });
     pdf.setFontSize(5); pdf.setTextColor(150, 150, 150);
     pdf.text('Token-ID: ' + tokenHex.substring(0, 8) + '...', 135, 114, { align: 'center' });
 

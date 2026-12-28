@@ -1,4 +1,4 @@
-// Extrahiert aus tor-gate.html fuer CSP-Compliance (AUDIT MED/HIGH-4, 2026-10-16)
+// Extrahiert aus tor-gate.html für CSP-Compliance (AUDIT MED/HIGH-4, 2026-10-16)
 'use strict';
 
 const ONION_HOST = "gkxjozyouiypb2gx5okxekid2mmlxfvzmup7usztsv2pwnr2wnajmoad.onion";
@@ -28,7 +28,7 @@ function detectTorBrowser() {
   const noPlugins = navigator.plugins.length === 0;
   const isMobile = /Android|iPhone|iPad/.test(ua);
 
-  // Wenn Firefox + runde Bildschirmgroesse + keine Plugins = sehr wahrscheinlich Tor Browser
+  // Wenn Firefox + runde Bildschirmgröße + keine Plugins = sehr wahrscheinlich Tor Browser
   if (isFirefox && screenRound && noPlugins && !isMobile) return true;
 
   // Alternativer check: location.hostname war schon .onion
@@ -41,7 +41,7 @@ function detectTorBrowser() {
 if (location.hostname.endsWith('.onion')) {
   location.href = '/savetrigger.html' + params;
 } else {
-  // Pruefen ob Tor Browser
+  // Prüfen ob Tor Browser
   setTimeout(() => {
     document.getElementById('checking').style.display = 'none';
     if (detectTorBrowser()) {

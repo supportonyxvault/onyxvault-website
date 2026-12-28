@@ -58,7 +58,7 @@ async function decryptCipher(cipherB64, key) {
 // ──────────────────────────────────────────────────────────────────
 // URL-Hash (#t=TOKEN) wird NIE an Server gesendet, taucht nicht in
 // nginx access_logs oder Referer-Headers auf. Query (?t=TOKEN) landet
-// ueberall. Nach dem Lesen entfernen wir den Hash sofort aus der URL
+// überall. Nach dem Lesen entfernen wir den Hash sofort aus der URL
 // damit er auch nicht in Browser-History bleibt.
 let token = null;
 const hashParams = new URLSearchParams(location.hash.startsWith('#') ? location.hash.slice(1) : location.hash);
@@ -132,7 +132,7 @@ async function processTriggerFile(file) {
         cv.width = vp.width; cv.height = vp.height;
         await page.render({ canvasContext: cv.getContext('2d'), viewport: vp }).promise;
         canvasList.push(cv);
-        // Zusaetzliche Crops: linke + rechte Haelfte sowie 4 Quadranten
+        // Zusätzliche Crops: linke + rechte Hälfte sowie 4 Quadranten
         // damit jsQR auch dichte oder randstaendige QRs findet
         const hw = Math.floor(vp.width / 2);
         const hh = Math.floor(vp.height / 2);
@@ -142,8 +142,8 @@ async function processTriggerFile(file) {
           c.getContext('2d').drawImage(cv, sx, sy, sw, sh, 0, 0, sw, sh);
           return c;
         };
-        canvasList.push(makeCrop(0,  0,  hw, vp.height));          // linke Haelfte (voll)
-        canvasList.push(makeCrop(hw, 0,  hw, vp.height));          // rechte Haelfte (voll)
+        canvasList.push(makeCrop(0,  0,  hw, vp.height));          // linke Hälfte (voll)
+        canvasList.push(makeCrop(hw, 0,  hw, vp.height));          // rechte Hälfte (voll)
         canvasList.push(makeCrop(0,  0,  hw, hh));                 // Quadrant oben-links
         canvasList.push(makeCrop(hw, 0,  hw, hh));                 // Quadrant oben-rechts
         canvasList.push(makeCrop(0,  hh, hw, hh));                 // Quadrant unten-links
@@ -169,7 +169,7 @@ async function processTriggerFile(file) {
       if (foundQR) break;
     }
     if (foundQR) { handleQR2(foundQR); }
-    else { status.innerHTML = '<span class="err">❌ Kein QR2 (verschluesselter Code) in Datei gefunden.</span>'; }
+    else { status.innerHTML = '<span class="err">❌ Kein QR2 (verschlüsselter Code) in Datei gefunden.</span>'; }
   } catch (err) { status.innerHTML = '<span class="err">❌ Fehler: ' + err.message + '</span>'; }
 }
 
@@ -214,12 +214,12 @@ document.getElementById('triggerBtn').addEventListener('click', async () => {
     if (!idRes.ok) {
       throw new Error('Master-QR Fehler: ' + (idRes.error || 'unbekannt'));
     }
-    stat.textContent = '✅ Identitaet geladen (' + idRes.appId + '). Signiere Kill-Event...';
+    stat.textContent = '✅ Identität geladen (' + idRes.appId + '). Signiere Kill-Event...';
     const killRes = await Hermes.sendKillCommand();
     if (killRes.ok) {
       stat.innerHTML = '<span class="ok">✅ KILL-SIGNAL GESENDET an ' + killRes.relaysReached + '/' + killRes.relaysTotal + ' Nostr-Relays!</span><br>' +
         '<span class="meta">Event-ID: ' + killRes.eventId.substring(0, 16) + '...</span><br>' +
-        '<span class="meta">Das Handy der Zielperson wird bei naechster Online-Verbindung geloescht.</span>';
+        '<span class="meta">Das Handy der Zielperson wird bei nächster Online-Verbindung gelöscht.</span>';
       btn.textContent = '✅ Gesendet';
     } else {
       throw new Error('Nostr-Versand fehlgeschlagen: ' + (killRes.error || 'unbekannt'));

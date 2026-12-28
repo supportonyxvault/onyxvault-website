@@ -1,4 +1,4 @@
-// Extrahiert aus register.html fuer CSP-Compliance (AUDIT MED/HIGH-4, 2026-10-16)
+// Extrahiert aus register.html für CSP-Compliance (AUDIT MED/HIGH-4, 2026-10-16)
 'use strict';
 
 'use strict';
@@ -63,7 +63,7 @@ function renderResult(result) {
  * Garantiert dass canvas.toDataURL() danach eine echte PNG liefert.
  */
 function renderQRToCanvas(text, canvas) {
-  // Automatisch die kleinste type-number waehlen die den Text aufnimmt
+  // Automatisch die kleinste type-number wählen die den Text aufnimmt
   let qr = null;
   for (let typeNum = 4; typeNum <= 40; typeNum++) {
     try {
@@ -79,7 +79,7 @@ function renderQRToCanvas(text, canvas) {
   if (!qr) throw new Error('QR konnte nicht erzeugt werden (text zu lang)');
 
   const modules = qr.getModuleCount();
-  const cellSize = 6;         // 6 Pixel pro Modul = handliche Groesse
+  const cellSize = 6;         // 6 Pixel pro Modul = handliche Größe
   const margin = 4;           // 4 Module Rand (quiet zone)
   const totalPx = (modules + margin * 2) * cellSize;
 

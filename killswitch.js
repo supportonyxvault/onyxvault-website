@@ -1,4 +1,4 @@
-﻿// killswitch.js - Fixed 2026-12-28: dropZone handler + Progress-Overlay fuer Kill-Signal
+﻿// killswitch.js - Fixed 2026-12-28: dropZone handler + Progress-Overlay für Kill-Signal
 'use strict';
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -37,7 +37,7 @@ async function processFile(file) {
     OnyxUI.status('uploadStatus', 'Pruefe Master-QR...', 'info');
     const res = await Hermes.saveIdentity(code.data);
     if (res.ok) {
-      OnyxUI.status('uploadStatus', 'Tresor identifiziert - bereit zum Ausloesen', 'ok');
+      OnyxUI.status('uploadStatus', 'Tresor identifiziert - bereit zum Auslösen', 'ok');
       document.getElementById('displayAppId').textContent = res.appId;
       document.getElementById('killSection').style.display = 'block';
     } else {
@@ -60,17 +60,17 @@ async function triggerKillNow() {
   OnyxProgress.log('Signiere Kill-Event (Nostr Kind 30078 - GONE)...');
   OnyxProgress.set(5);
   const animInterval = OnyxProgress.animate(5, 85, 12000);
-  OnyxProgress.log('Verbinde zu Nostr-Relays (nur .onion ueber Tor)...');
+  OnyxProgress.log('Verbinde zu Nostr-Relays (nur .onion über Tor)...');
   try {
     const res = await Hermes.sendKillCommand();
     clearInterval(animInterval);
     if (res.ok) {
       OnyxProgress.set(100, 'An ' + res.relaysReached + '/' + res.relaysTotal + ' Relays publiziert!');
       OnyxProgress.log('Event-ID: ' + res.eventId.substring(0,16) + '...');
-      OnyxProgress.log('Tresor wird bei naechster Verbindung vernichtet.');
+      OnyxProgress.log('Tresor wird bei nächster Verbindung vernichtet.');
       setTimeout(() => {
         OnyxProgress.hide();
-        alert('KILL-SIGNAL GESENDET\n\n' + res.relaysReached + '/' + res.relaysTotal + ' Nostr-Relays erreicht\nEvent: ' + res.eventId.substring(0,16) + '...\n\nDein Tresor wird bei der naechsten Verbindung vernichtet.');
+        alert('KILL-SIGNAL GESENDET\n\n' + res.relaysReached + '/' + res.relaysTotal + ' Nostr-Relays erreicht\nEvent: ' + res.eventId.substring(0,16) + '...\n\nDein Tresor wird bei der nächsten Verbindung vernichtet.');
       }, 2000);
     } else {
       OnyxProgress.set(0, 'Fehler: ' + (res.error || 'unbekannt'));

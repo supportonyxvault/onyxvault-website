@@ -92,7 +92,7 @@
     <div class="upload-zone" id="dropZoneMaster" tabindex="0" role="button" aria-label="Master-QR hochladen oder reinziehen">
       <div class="upload-icon">📱</div>
       <div><strong>Master-QR hier reinziehen</strong></div>
-      <div style="opacity:0.7;font-size:13px;margin-top:8px">Oder klicken zum Auswaehlen (PNG / JPG)</div>
+      <div style="opacity:0.7;font-size:13px;margin-top:8px">Oder klicken zum Auswählen (PNG / JPG)</div>
       <input type="file" id="masterQrFile" accept="image/*" class="file-input" hidden>
     </div>
     <div id="uploadStatus" class="status-line"></div>
@@ -106,11 +106,11 @@
     <h2>2. Sicherheitsmodus wählen</h2>
     <label class="radio-row">
       <input type="radio" name="mode" value="fallback" checked>
-      <strong>Standard (empfohlen):</strong> Token-only Verschlüsselung — funktioniert IMMER, auch wenn Server down ist. QR-Scan + Clearnet-Relay. IP leakt an GitHub (im Notfall akzeptabel).
+      <strong>Standard (empfohlen):</strong> Token-only Verschlüsselung — funktioniert IMMER, auch wenn Server down ist. QR-Scan + Clearnet-Relay. Hinweis: Bei Clearnet-Zugriff kennt der Hoster deine IP — für Notfälle über Tor Browser nutzen.
     </label>
     <label class="radio-row disabled">
       <input type="radio" name="mode" value="secure" disabled>
-      <strong>Max-Secure (Server-Key):</strong> Benötigt Onion-Server mit SERVER_SECRET. <em>Noch nicht aktiviert in V1.</em>
+      <strong>Max-Secure (Server-Key):</strong> Benötigt Onion-Server mit SERVER_SECRET. <em style="color:#9a9aae;">Für Enterprise-Setups mit eigenem Server geplant.</em>
     </label>
     <button id="generateBtn" class="btn-primary">🖨️ SaveCard PDF generieren</button>
   </div>

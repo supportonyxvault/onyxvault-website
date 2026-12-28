@@ -1,4 +1,4 @@
-﻿// recovery.js - Fixed 2026-12-28: dropZone handler + Progress-Overlay fuer Nostr-Versand
+﻿// recovery.js - Fixed 2026-12-28: dropZone handler + Progress-Overlay für Nostr-Versand
 'use strict';
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -62,17 +62,17 @@ async function sendRecoveryNow() {
   OnyxProgress.set(5);
   // Fake-animate up to 85% over 12s while Promise.all resolves in background
   const animInterval = OnyxProgress.animate(5, 85, 12000);
-  OnyxProgress.log('Verbinde zu Nostr-Relays (nur .onion ueber Tor)...');
+  OnyxProgress.log('Verbinde zu Nostr-Relays (nur .onion über Tor)...');
   try {
     const res = await Hermes.sendRecoveryCommand();
     clearInterval(animInterval);
     if (res.ok) {
       OnyxProgress.set(100, 'Fertig! An ' + res.relaysReached + '/' + res.relaysTotal + ' Relays publiziert.');
       OnyxProgress.log('Event-ID: ' + res.eventId.substring(0,16) + '...');
-      OnyxProgress.log('Deine App entsperrt sich beim naechsten Online-Gehen.');
+      OnyxProgress.log('Deine App entsperrt sich beim nächsten Online-Gehen.');
       setTimeout(() => {
         OnyxProgress.hide();
-        alert('RECOVERY-SIGNAL GESENDET\n\n' + res.relaysReached + '/' + res.relaysTotal + ' Nostr-Relays erreicht\nEvent: ' + res.eventId.substring(0,16) + '...\n\nDeine App entsperrt sich beim naechsten Online-Gehen.');
+        alert('RECOVERY-SIGNAL GESENDET\n\n' + res.relaysReached + '/' + res.relaysTotal + ' Nostr-Relays erreicht\nEvent: ' + res.eventId.substring(0,16) + '...\n\nDeine App entsperrt sich beim nächsten Online-Gehen.');
       }, 2000);
     } else {
       OnyxProgress.set(0, 'Fehler: ' + (res.error || 'unbekannt'));
